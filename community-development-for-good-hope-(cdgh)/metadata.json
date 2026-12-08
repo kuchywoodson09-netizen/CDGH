@@ -1,0 +1,6 @@
+{
+  "name": "Community Development For Good Hope (CDGH)",
+  "description": "Empowering Futures, Inspiring Change — Institutional website, program dossiers, partnership hub, and staff CMS for Community Development For Good Hope (CDGH) in Kakuma Refugee Camp, Turkana West, Kenya.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
